@@ -16,7 +16,7 @@
   "cloudflare": {
     "bindings": {
       "SCOPEDB_ENDPOINT": {
-        "description": "Your ScopeDB Cloud workspace endpoint URL (for example, https://<workspace>.scopedb.cloud)."
+        "description": "Your ScopeDB Cloud workspace endpoint URL (for example, https://ap-southeast-1.aws.scopedb.cloud)."
       },
       "SCOPEDB_API_KEY": {
         "description": "Your ScopeDB workspace API key with append permissions."

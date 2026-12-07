@@ -65,13 +65,13 @@ pnpm exec wrangler secret put SCOPEDB_API_KEY
 pnpm run deploy
 ```
 
-| Binding            | Type   | Default                    | Description                                                                  |
-| ------------------ | ------ | -------------------------- | ---------------------------------------------------------------------------- |
-| `SCOPEDB_ENDPOINT` | Secret | *(Required)*               | ScopeDB Cloud workspace endpoint (for example, `https://<id>.scopedb.cloud`) |
-| `SCOPEDB_API_KEY`  | Secret | *(Required)*               | ScopeDB workspace API key with append access to the target table             |
-| `SCOPEDB_DATABASE` | Var    | `scopedb`                  | Target database name in [wrangler.toml](wrangler.toml)                       |
-| `SCOPEDB_SCHEMA`   | Var    | `public`                   | Target schema name in [wrangler.toml](wrangler.toml)                         |
-| `SCOPEDB_TABLE`    | Var    | `cloudflare_worker_events` | Target table name in [wrangler.toml](wrangler.toml)                          |
+| Binding            | Type   | Default                    | Description                                                                                  |
+| ------------------ | ------ | -------------------------- | -------------------------------------------------------------------------------------------- |
+| `SCOPEDB_ENDPOINT` | Secret | *(Required)*               | ScopeDB Cloud workspace endpoint (for example, `https://ap-southeast-1.aws.scopedb.cloud`)   |
+| `SCOPEDB_API_KEY`  | Secret | *(Required)*               | ScopeDB workspace API key with append access to the target table                             |
+| `SCOPEDB_DATABASE` | Var    | `scopedb`                  | Target database name in [wrangler.toml](wrangler.toml)                                       |
+| `SCOPEDB_SCHEMA`   | Var    | `public`                   | Target schema name in [wrangler.toml](wrangler.toml)                                         |
+| `SCOPEDB_TABLE`    | Var    | `cloudflare_worker_events` | Target table name in [wrangler.toml](wrangler.toml)                                          |
 
 ### 3. Attach your producer Workers
 
